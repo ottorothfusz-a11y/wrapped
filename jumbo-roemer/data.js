@@ -43,12 +43,6 @@ window.DATA = {
       ["club8.jpg","Sophia Meijer","@sophiameijr"]
     ] },
 
-  cadeau: { titel: "1 gratis video in 2027",
-    tekst: "Wij bedenken het concept, filmen en monteren. Jullie hoeven alleen maar te zeggen wanneer.",
-    geldig: "Geldig t/m maart 2027",
-    extra: "Ken je iemand die hier ook blij van wordt? Stuur je Wrapped door.",
-    deel: "Kijk wat Mister Socials dit jaar voor ons deed 👀" },
-
   fotos: [],      // shootfoto's van 30 november, bv. "shoot1.jpg"  (max 5)
   muziek: { c: "muziek_gta6.mp3", a: "muziek_gta.mp3", b: "muziek_kat.mp3" },   // c = start + weergaven, a = vanaf terugspoelen, b = nostalgie (vanaf Zo zag jullie 2026 eruit)
   start: "2026-10-30",   // eerste video live (Doelkleur)
